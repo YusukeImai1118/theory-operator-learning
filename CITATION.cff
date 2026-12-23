@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying theoretical proofs, please cite it using the metadata below."
+type: software
+title: "Operator learning of relativistic and quantum mechanics from single shifted and anharmonic springs"
+version: 1.0.0
+date-released: "2026-12-24"
+license: MIT
+authors:
+  - family-names: "Imai"
+    given-names: "Yusuke"
+    affiliation: "Aarhus University"
+    email: "93imaiyusuke@gmail.com"
+    orcid: "https://orcid.org/0009-0006-6949-1604"
+keywords:
+  - "operator learning"
+  - "physics-informed machine learning"
+  - "special relativity"
+  - "general relativity"
+  - "effective one-body"
+  - "quantum mechanics"
+  - "semiclassical wavepacket dynamics"
+abstract: >-
+  Source code, symbolic SymPy theorem proofs, benchmark JSON outputs, and trained PyTorch model
+  checkpoints for variational theory-to-theory operator learning where every neural network is
+  trained solely on trajectories of a single spring family and evaluated zero-shot on arbitrary
+  unseen classical potentials across perturbative and non-perturbative relativistic mechanics and
+  exact Time-Dependent Schrodinger Equation quantum wavepacket dynamics.
