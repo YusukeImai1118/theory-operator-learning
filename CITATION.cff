@@ -3,6 +3,7 @@ message: "If you use this software or the accompanying theoretical proofs, pleas
 type: software
 title: "Operator learning of relativistic and quantum mechanics from single shifted and anharmonic springs"
 version: 1.0.0
+doi: "10.5281/zenodo.25584350"
 date-released: "2026-12-24"
 license: MIT
 authors:

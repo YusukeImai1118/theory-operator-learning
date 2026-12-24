@@ -107,7 +107,7 @@ def make_fig1():
     nb_node = [r3["metrics"]["morse_s1"]["node_gnn"], r3["metrics"]["figure8_s2"]["node_gnn"], r3["metrics"]["triple_s2"]["node_gnn"]]
     ax.bar(xn - wb, nb_newt, width=wb, color="#94a3b8", label="Classical Newton")
     ax.bar(xn, nb_edge, width=wb, color="#f59e0b", label="Pairwise Edge-GNN (2-body sum)")
-    ax.bar(xn + wb, nb_node, width=wb, color="#16a34a", label="Equivalence-Principle Node-GNN")
+    ax.bar(xn + wb, nb_node, width=wb, color="#16a34a", label="Node-potential Node-GNN")
     ax.set_yscale("log")
     ax.set_xticks(xn)
     ax.set_xticklabels(nb_cases, fontsize=8.5)
@@ -271,13 +271,13 @@ def make_fig3():
     ax.plot(tb, vb["q_nn"], "--", color="#16a34a", lw=2.1, label="Quartic-spring QuantumNN (0.288)")
     ax.set_xlabel("Time t", fontsize=9)
     ax.set_ylabel("Wavepacket center <x>(t)", fontsize=9)
-    ax.set_title("Zero-shot quantum barrier tunneling", fontsize=10, fontweight="bold")
+    ax.set_title("Sub-barrier wavepacket centroid crossing", fontsize=10, fontweight="bold")
     ax.legend(fontsize=7.3, loc="lower left", frameon=True, facecolor="#f8fafc", edgecolor="#cbd5e1")
 
     ax = axes[1, 1]
     style_ax(ax, "d")
     bm = r6["benchmarks_rmse"]
-    q_tasks = ["Barrier\nTunneling", "Coulomb\nCollapse", "Morse\nZero-Point", "Double-Well\nCrossing"]
+    q_tasks = ["Sub-Barrier\nCentroid", "Coulomb\nCollapse", "Morse\nZero-Point", "Double-Well\nCentroid"]
     xq = np.arange(4)
     cl_v = [bm["barrier_tunneling"]["newton"], bm["coulomb_stabilization"]["classical_cloud"], bm["morse_zero_point"]["newton"], bm["double_well"]["newton"]]
     hm_v = [bm["barrier_tunneling"]["harmonic_nn"], bm["coulomb_stabilization"]["harmonic_nn"], bm["morse_zero_point"]["harmonic_nn"], bm["double_well"]["harmonic_nn"]]
